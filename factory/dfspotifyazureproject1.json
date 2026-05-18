@@ -1,0 +1,15 @@
+{
+	"name": "dfspotifyazureproject1",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Enabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "a62b32ff-805b-4e03-9c14-937b9b8dbd4c",
+		"tenantId": "ed07d1d9-3f2b-4c99-94e5-251eca9a3433"
+	}
+}
